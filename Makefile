@@ -45,3 +45,4 @@ fmt :
 
 generate :
 	go generate ./...
+# baseline CI run
